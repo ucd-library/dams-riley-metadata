@@ -23,9 +23,6 @@
   "schema:about": [
     {
       "@id": "http://id.worldcat.org/fast/813301"
-    },
-    {
-      "@id": "http://id.worldcat.org/fast/1423689"
     }
   ],
   "schema:datePublished": {
