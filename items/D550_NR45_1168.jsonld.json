@@ -23,9 +23,6 @@
   "schema:about": [
     {
       "@id": "http://id.worldcat.org/fast/1205207"
-    },
-    {
-      "@id": "http://id.worldcat.org/fast/813301"
     }
   ],
   "schema:datePublished": "1996-10",
